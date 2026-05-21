@@ -1,0 +1,26 @@
+// Province
+export interface Province {
+  id: string; // "11", "12", "13", ...
+  name: string; // "ACEH", "SUMATERA UTARA", ...
+}
+
+// Regency (Kota/Kabupaten)
+export interface Regency {
+  id: string; // "1101", "1102", ...
+  province_id: string;
+  name: string; // "KAB. ACEH SELATAN", ...
+}
+
+// District (Kecamatan)
+export interface District {
+  id: string; // "110101", "110102", ...
+  regency_id: string;
+  name: string; // "Bakongan", ...
+}
+
+// Village (Desa/Kelurahan)
+export interface Village {
+  id: string; // "1101012001", ...
+  district_id: string;
+  name: string; // "Keude Bakongan", ...
+}

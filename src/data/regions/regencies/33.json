@@ -1,0 +1,12 @@
+[
+  { "id": "3301", "province_id": "33", "name": "KAB. CILACAP" },
+  { "id": "3302", "province_id": "33", "name": "KAB. BANYUMAS" },
+  { "id": "3303", "province_id": "33", "name": "KAB. PURBALINGGA" },
+  { "id": "3304", "province_id": "33", "name": "KAB. BANJARNEGARA" },
+  { "id": "3305", "province_id": "33", "name": "KAB. KEBUMEN" },
+  { "id": "3306", "province_id": "33", "name": "KAB. PURWOREJO" },
+  { "id": "3307", "province_id": "33", "name": "KAB. WONOSOBO" },
+  { "id": "3371", "province_id": "33", "name": "KOTA SEMARANG" },
+  { "id": "3372", "province_id": "33", "name": "KOTA SURAKARTA" },
+  { "id": "3373", "province_id": "33", "name": "KOTA SALATIGA" }
+]

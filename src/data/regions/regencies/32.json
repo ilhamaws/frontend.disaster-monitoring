@@ -1,0 +1,12 @@
+[
+  { "id": "3201", "province_id": "32", "name": "KAB. BOGOR" },
+  { "id": "3202", "province_id": "32", "name": "KAB. SUKABUMI" },
+  { "id": "3203", "province_id": "32", "name": "KAB. CIANJUR" },
+  { "id": "3204", "province_id": "32", "name": "KAB. BANDUNG" },
+  { "id": "3205", "province_id": "32", "name": "KAB. GARUT" },
+  { "id": "3206", "province_id": "32", "name": "KAB. TASIKMALAYA" },
+  { "id": "3207", "province_id": "32", "name": "KAB. CIAMIS" },
+  { "id": "3271", "province_id": "32", "name": "KOTA BOGOR" },
+  { "id": "3273", "province_id": "32", "name": "KOTA BANDUNG" },
+  { "id": "3274", "province_id": "32", "name": "KOTA CIREBON" }
+]

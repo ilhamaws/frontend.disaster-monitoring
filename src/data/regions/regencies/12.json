@@ -1,0 +1,12 @@
+[
+  { "id": "1201", "province_id": "12", "name": "KAB. TAPANULI TENGAH" },
+  { "id": "1202", "province_id": "12", "name": "KAB. TAPANULI UTARA" },
+  { "id": "1203", "province_id": "12", "name": "KAB. TAPANULI SELATAN" },
+  { "id": "1204", "province_id": "12", "name": "KAB. NIAS" },
+  { "id": "1205", "province_id": "12", "name": "KAB. LANGKAT" },
+  { "id": "1206", "province_id": "12", "name": "KAB. KARO" },
+  { "id": "1207", "province_id": "12", "name": "KAB. DELI SERDANG" },
+  { "id": "1271", "province_id": "12", "name": "KOTA MEDAN" },
+  { "id": "1272", "province_id": "12", "name": "KOTA PEMATANG SIANTAR" },
+  { "id": "1273", "province_id": "12", "name": "KOTA BINJAI" }
+]
